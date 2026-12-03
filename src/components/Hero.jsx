@@ -1,6 +1,10 @@
 import React from 'react'
 import profile from '../assets/anish1.jpg'
 
+function HandleClick(url){
+  window.open(url)
+}
+
 const Hero = () => {
   return (
     <div
@@ -19,13 +23,16 @@ const Hero = () => {
           </div>
 
           <div id='hero-desc-para' className="max-w-xl">
-            <p className="text-lg leading-8 text-gray-400">
+            <p className="text-lg leading-8 text-gray-400 mb-10">
               I'm a Computer Engineering undergraduate passionate about
               software development and problem-solving. I enjoy exploring
               new technologies, building practical projects, and sharpening my
               programming skills through competitive coding. Always curious,
               always learning, and driven to turn ideas into meaningful solutions.
             </p>
+            <div id='resume'>
+              <button className="bg-[#ffffff] text-[#0F172A] px-6 py-2 rounded-lg font-semibold hover:bg-[#ffffff] cursor-pointer hover:transform" onClick={()=>HandleClick('/AnishN.pdf')}>Resume</button>
+            </div>
           </div>
         </div>
 

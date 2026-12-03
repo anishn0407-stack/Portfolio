@@ -14,16 +14,16 @@ import { FaJava, FaCss3Alt } from 'react-icons/fa'
 const About = () => {
 
   const tools = [
-    { name: 'C++', icon: <SiCplusplus color="#00599C" /> },
-    { name: 'Python', icon: <SiPython color="#3776AB" /> },
-    { name: 'Java', icon: <FaJava color="#ED8B00" /> },
-    { name: 'React', icon: <SiReact color="#61DAFB" /> },
-    { name: 'Django', icon: <SiDjango color="#7E22CE" /> },
-    { name: 'HTML5', icon: <SiHtml5 color="#E34F26" /> },
-    { name: 'CSS3', icon: <FaCss3Alt color="#1572B6" /> },
-    { name: 'JavaScript', icon: <SiJavascript color="#F7DF1E" /> },
-    { name: 'Git', icon: <SiGit color="#F05032" /> },
-    { name: 'GitHub', icon: <SiGithub color="#FFFFFF" /> },
+    {name: 'C++', icon: <SiCplusplus color="#00599C" />},
+    {name: 'Python', icon: <SiPython color="#3776AB" />},
+    {name: 'Java', icon: <FaJava color="#ED8B00" />},
+    {name: 'React', icon: <SiReact color="#61DAFB" />},
+    {name: 'Django', icon: <SiDjango color="#7E22CE" />},
+    {name: 'HTML5', icon: <SiHtml5 color="#E34F26" />},
+    {name: 'CSS3', icon: <FaCss3Alt color="#1572B6" />},
+    {name: 'JavaScript', icon: <SiJavascript color="#F7DF1E" />},
+    {name: 'Git', icon: <SiGit color="#F05032" />},
+    {name: 'GitHub', icon: <SiGithub color="#FFFFFF" />},
   ]
 
   const hobbies = [
@@ -37,11 +37,10 @@ const About = () => {
 
   const toolCards = []
 
-  for (let i = 0; i<tools.length*2; i++) {
+  for(let i = 0; i<tools.length*2; i++) {
     const tool = tools[i % tools.length]
     toolCards.push(
-      <div
-        key={i}
+      <div key={i}
         className="flex cursor-pointer items-center gap-4 rounded-2xl border border-gray-800 bg-[#1E293B] px-6 py-5 duration-300 hover:-translate-y-2 hover:border-emerald-400/60 hover:bg-gray-800"
       >
         <span className="text-3xl">{tool.icon}</span>
@@ -54,11 +53,10 @@ const About = () => {
 
   const hobbyCards = []
 
-  for (let i = 0; i<hobbies.length*2; i++) {
+  for(let i = 0; i<hobbies.length*2; i++) {
     const hobby = hobbies[i % hobbies.length]
     hobbyCards.push(
-      <div
-        key={i}
+      <div key={i}
         className="flex cursor-pointer items-center gap-4 rounded-2xl border border-gray-800 bg-[#1E293B] px-6 py-5 duration-300 hover:-translate-y-2 hover:border-emerald-400/60 hover:bg-gray-800"
       >
         {hobby}
@@ -69,13 +67,13 @@ const About = () => {
   return (
     <div
       id="about"
-      className="overflow-hidden bg-[#0F172A] px-6 pt-12 text-white"
+      className="overflow-hidden bg-[#0F172A] px-6 pt-8 text-white"
     >
       <div id="about-head" className="mb-20 text-center">
-        <h4 className="mb-4 text-sm font-semibold tracking-[0.3em] text-emerald-400">
+        <h4 className="mb-4 text-0.5xl font-semibold tracking-[0.3em] text-emerald-400">
           ABOUT ME
         </h4>
-        <h1 className="mb-5 font-['Merriweather'] text-3xl font-bold">
+        <h1 className="mb-5 font-['Merriweather'] text-5xl font-bold">
           A Glimpse into my
           <span className="text-emerald-400"> World</span>
         </h1>

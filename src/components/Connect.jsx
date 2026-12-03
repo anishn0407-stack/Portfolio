@@ -4,7 +4,7 @@ import { SiCodio } from 'react-icons/si'
 
 const Connect = () => {
   return (
-    <div className="bg-[#0F172A] py-50 px-20">
+    <div className="bg-[#0F172A] px-20 pt-12">
 
       <div
         id="cn"
@@ -49,8 +49,7 @@ const Connect = () => {
         </div>
       </div>
 
-      <div
-        id="pro"
+      <div id="pro"
         className="mt-12 flex flex-col items-center justify-between gap-6  bg-[#111827] px-6 py-10 text-gray-400"
       >
         <p className="text-base font-semibold font-['Meriweather'] text-white">
@@ -59,25 +58,25 @@ const Connect = () => {
 
         <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
           <a
-            href="https://www.linkedin.com/in/anish-nagarkar-80b050393/"
+            href="https://www.linkedin.com/in/anish-nagarkar-80b050393/" target="_blank"
             className="flex items-center gap-2 hover:text-white"
           >
             <FaLinkedin />LinkedIn
           </a>
           <a
-            href="https://github.com/anishn0407-stack"
+            href="https://github.com/anishn0407-stack" target="_blank"
             className="flex items-center gap-2 hover:text-white"
           >
             <FaGithub />Github
           </a>
           <a
-            href="https://codolio.com/profile/an_123"
+            href="https://codolio.com/profile/an_123" target="_blank"
             className="flex items-center gap-2 hover:text-white"
           >
             <SiCodio />Codolio
           </a>
           <a
-            href="mailto:anishn0407@gmail.com"
+            href="mailto:anishn0407@gmail.com" target="_blank"
             className="flex items-center gap-2 hover:text-white"
           >
             <FaEnvelope />Email

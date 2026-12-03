@@ -10,8 +10,7 @@ const Achievements = () => {
       className="bg-[#0F172A] px-6 py-20 md:px-12 lg:px-20"
     >
       <h1 className="mb-4 text-center text-5xl font-['Merriweather',serif] font-bold text-white">
-        Achievements and
-        <span className='text-emerald-400'> Highlights</span>
+        Achievements and <span className='text-emerald-400'> Highlights</span>
       </h1>
       <p className="text-base text-center mb-16 text-gray-400">
         Milestones and highlights of my journey.

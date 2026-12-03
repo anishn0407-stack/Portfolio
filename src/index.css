@@ -1,26 +1,30 @@
 @import "tailwindcss";
-@keyframes scrollFwd {
-  from {
+@keyframes scrollFwd{
+  from{
     transform: translateX(0);
   }
-  to {
+  to{
     transform: translateX(-50%);
   }
 }
 
-@keyframes scrollRev {
-  from {
+@keyframes scrollRev{
+  from{
     transform: translateX(-50%);
   }
-  to {
+  to{
     transform: translateX(0);
   }
 }
 
-#toolbox-track {
+html{
+  scroll-behavior: smooth;
+}
+
+#toolbox-track{
   animation: scrollFwd 25s linear infinite;
 }
 
-#toolbox-track1 {
+#toolbox-track1{
   animation: scrollRev 30s linear infinite;
 }

@@ -18,7 +18,7 @@ const Achievements = () => {
 
       <div className="flex justify-center gap-8 mt-12">
 
-        <div className="w-full overflow-hidden rounded-2xl border border-white/10 bg-[#1E293B] duration-300 hover:-translate-y-2 hover:border-emerald-400/50 hover:shadow-lg hover:shadow-emerald-400/10">
+        <div className="w-full overflow-hidden rounded-2xl border border-white/10 bg-[#1E293B] duration-300 hover:-translate-y-2 hover:border-emerald-400">
           <div className="h-52 overflow-hidden">
             <img
               src={adobe}
@@ -37,7 +37,7 @@ const Achievements = () => {
           </div>
         </div>
 
-        <div className="w-full overflow-hidden rounded-2xl border border-white/10 bg-[#1E293B] duration-300 hover:-translate-y-2 hover:border-emerald-400/50">
+        <div className="w-full overflow-hidden rounded-2xl border border-white/10 bg-[#1E293B] duration-300 hover:-translate-y-2 hover:border-emerald-400">
           <div className="h-52 overflow-hidden">
             <img
               src={cp}
@@ -57,7 +57,7 @@ const Achievements = () => {
           </div>
         </div>
 
-        <div className="w-full overflow-hidden rounded-2xl border border-white/10 bg-[#1E293B] duration-300 hover:-translate-y-2 hover:border-emerald-400/50">
+        <div className="w-full overflow-hidden rounded-2xl border border-white/10 bg-[#1E293B] duration-300 hover:-translate-y-2 hover:border-emerald-400">
           <div className="h-52 overflow-hidden">
             <img
               src={hb}

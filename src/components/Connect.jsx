@@ -8,23 +8,24 @@ const Connect = () => {
   const [message, setMessage] = useState('')
   const [status, setStatus] = useState('')
 
-  const handleEmail = (e) => setEmail(e.target.value)
-  const handleSubject = (e) => setSubject(e.target.value)
-  const handleMessage = (e) => setMessage(e.target.value)
-
-  const handleSend = () => {
+  function handleEmail(e){
+    setEmail(e.target.value)
+  }
+  function handleSubject(e){
+    setSubject(e.target.value)
+  }
+  function handleMessage(e){
+    setMessage(e.target.value)
+  }
+  function handleSend(){
     if (email !== '' && subject !== '' && message !== '') {
       setStatus('success')
       setEmail('')
       setSubject('')
       setMessage('')
     } 
-    else {
-      setStatus('error')
-    }
   }
-
-  const handleClose = () => {
+  function handleClose(){
     setStatus('')
   }
 
@@ -48,22 +49,19 @@ const Connect = () => {
 
         <div id="cn-form" className="flex w-[50%] flex-col gap-5">
           <input
-            type="email"
-            value={email}
+            type="text"
             onChange={handleEmail}
             placeholder="Your email"
             className="w-full rounded-lg border border-white/30 bg-white/25 px-5 py-4 font-['Inter'] text-lg text-[#0F172A] placeholder:text-slate-400 focus:border-[#0F172A] focus:outline-none"
           />
           <input
             type="text"
-            value={subject}
             onChange={handleSubject}
             placeholder="Subject"
             className="w-full rounded-lg border border-white/30 bg-white/25 px-5 py-4 font-['Inter'] text-lg text-[#0F172A] placeholder:text-slate-400 focus:border-[#0F172A] focus:outline-none"
           />
           <textarea
             rows={4}
-            value={message}
             onChange={handleMessage}
             placeholder="Your message"
             className="w-full rounded-lg border border-white/30 bg-white/25 px-5 py-4 font-['Inter'] text-lg text-[#0F172A] placeholder:text-slate-400 focus:border-[#0F172A] focus:outline-none"
@@ -120,38 +118,22 @@ const Connect = () => {
       </div>
 
       {status === 'success' && (
-  <div className="fixed inset-0 z-100 flex items-center justify-center bg-black/60 px-4">
-    <div className="w-full max-w-sm rounded-2xl border border-emerald-400/40 bg-[#1E293B] p-8 text-center">
-      <h3 className="text-2xl font-bold text-emerald-400">Message Sent!</h3>
-      <p className="mt-3 text-sm text-gray-400">
-        Thanks for reaching out. I'll get back to you soon.
-      </p>
-      <button
-        onClick={handleClose}
-        className="mt-6 w-full cursor-pointer rounded-lg bg-[#34D399] px-6 py-3 font-semibold text-black hover:bg-emerald-300"
-      >
-        Done
-      </button>
-    </div>
-  </div>
-)}
+        <div className="fixed inset-0 z-100 flex items-center justify-center bg-black/60 px-4">
+          <div className="w-full max-w-sm rounded-2xl bg-[#1E293B] p-8 text-center">
+            <h3 className="text-2xl font-bold text-emerald-400">Message Sent!</h3>
+            <p className="mt-3 text-sm text-gray-400">
+              Thanks for reaching out. I'll get back to you soon.
+            </p>
+            <button
+              onClick={handleClose}
+              className="mt-6 w-full cursor-pointer rounded-lg bg-[#34D399] px-6 py-3 font-semibold text-black"
+            >
+            Done
+            </button>
+          </div>
+        </div>
+      )}
 
-{status === 'error' && (
-  <div className="fixed inset-0 z-100 flex items-center justify-center bg-black/60 px-4">
-    <div className="w-full max-w-sm rounded-2xl border border-red-400/40 bg-[#1E293B] p-8 text-center">
-      <h3 className="text-2xl font-bold text-red-400">Missing Details</h3>
-      <p className="mt-3 text-sm text-gray-400">
-        Please fill in all the fields.
-      </p>
-      <button
-        onClick={handleClose}
-        className="mt-6 w-full cursor-pointer rounded-lg bg-red-400 px-6 py-3 font-semibold text-black hover:bg-red-300"
-      >
-        Got it
-      </button>
-    </div>
-  </div>
-)}
     </div>
   )
 }

@@ -30,9 +30,8 @@ const Connect = () => {
   }
 
   return (
-    <div className="bg-[#0F172A] px-20 pt-12">
-      <div
-        id="cn"
+    <div className="bg-[#0F172A] px-20 pt-14">
+      <div id="cn"
         className="flex flex-row gap-8 overflow-hidden rounded-3xl bg-[#4FCBD0] px-10 py-16 text-[#0F172A]"
       >
         <div className="w-[50%]">
@@ -52,19 +51,19 @@ const Connect = () => {
             type="text"
             onChange={handleEmail}
             placeholder="Your email"
-            className="w-full rounded-lg border border-white/30 bg-white/25 px-5 py-4 font-['Inter'] text-lg text-[#0F172A] placeholder:text-slate-400 focus:border-[#0F172A] focus:outline-none"
+            className="w-full rounded-lg border border-white/30 bg-white/25 px-5 py-4 font-['Inter'] text-lg text-[#0F172A] placeholder:text-slate-400"
           />
           <input
             type="text"
             onChange={handleSubject}
             placeholder="Subject"
-            className="w-full rounded-lg border border-white/30 bg-white/25 px-5 py-4 font-['Inter'] text-lg text-[#0F172A] placeholder:text-slate-400 focus:border-[#0F172A] focus:outline-none"
+            className="w-full rounded-lg border border-white/30 bg-white/25 px-5 py-4 font-['Inter'] text-lg text-[#0F172A] placeholder:text-slate-400"
           />
           <textarea
             rows={4}
             onChange={handleMessage}
             placeholder="Your message"
-            className="w-full rounded-lg border border-white/30 bg-white/25 px-5 py-4 font-['Inter'] text-lg text-[#0F172A] placeholder:text-slate-400 focus:border-[#0F172A] focus:outline-none"
+            className="w-full rounded-lg border border-white/30 bg-white/25 px-5 py-4 font-['Inter'] text-lg text-[#0F172A] placeholder:text-slate-400"
           />
           <button
             onClick={handleSend}
@@ -87,7 +86,6 @@ const Connect = () => {
           <a
             href="https://www.linkedin.com/in/anish-nagarkar-80b050393/"
             target="_blank"
-            rel="noopener noreferrer"
             className="flex items-center gap-2 hover:text-white"
           >
             <FaLinkedin />LinkedIn
@@ -95,7 +93,6 @@ const Connect = () => {
           <a
             href="https://github.com/anishn0407-stack"
             target="_blank"
-            rel="noopener noreferrer"
             className="flex items-center gap-2 hover:text-white"
           >
             <FaGithub />Github
@@ -103,13 +100,13 @@ const Connect = () => {
           <a
             href="https://codolio.com/profile/an_123"
             target="_blank"
-            rel="noopener noreferrer"
             className="flex items-center gap-2 hover:text-white"
           >
             <SiCodio />Codolio
           </a>
           <a
             href="mailto:anishn0407@gmail.com"
+            target="_blank"
             className="flex items-center gap-2 hover:text-white"
           >
             <FaEnvelope />Email

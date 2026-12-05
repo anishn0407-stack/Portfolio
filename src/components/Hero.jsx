@@ -7,10 +7,7 @@ function HandleClick(url){
 
 const Hero = () => {
   return (
-    <div
-      id='hero'
-      className="min-h-screen flex flex-col bg-[#0F172A] px-16 lg:px-24 py-16"
-    >
+    <div id='hero' className="min-h-screen flex flex-col bg-[#0F172A] px-16 lg:px-24 py-16">
       <div className="flex items-center justify-between flex-1 mb-20">
         <div id='hero-desc' className="w-60% space-y-6">
           <div id='hero-desc-head'>
@@ -30,9 +27,7 @@ const Hero = () => {
               programming skills through competitive coding. Always curious,
               always learning, and driven to turn ideas into meaningful solutions.
             </p>
-            <div id='resume'>
-              <button className="bg-[#ffffff] text-[#0F172A] px-6 py-2 rounded-lg font-semibold hover:bg-[#ffffff] cursor-pointer hover:transform" onClick={()=>HandleClick('/AnishN.pdf')}>Resume</button>
-            </div>
+            <button className="bg-[#ffffff] text-[#0F172A] px-6 py-2 rounded-lg font-semibold cursor-pointer" onClick={()=>HandleClick('/AnishN.pdf')}>Resume</button>
           </div>
         </div>
 
@@ -40,7 +35,7 @@ const Hero = () => {
           <img
             src={profile}
             alt='Profile'
-            className="w-80 h-100 rounded-full object-cover object-top border-2 border-emerald-400/30"
+            className="w-80 h-100 rounded-full object-cover border-2 border-emerald-400/30"
           />
         </div>
       </div>

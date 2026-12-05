@@ -1,13 +1,6 @@
 import React from 'react'
 import {
-  SiCplusplus,
-  SiPython,
-  SiReact,
-  SiDjango,
-  SiHtml5,
-  SiJavascript,
-  SiGit,
-  SiGithub,
+  SiCplusplus, SiPython, SiReact, SiHtml5, SiJavascript, SiGit, SiGithub,
 } from 'react-icons/si'
 import { FaJava, FaCss3Alt } from 'react-icons/fa'
 
@@ -18,7 +11,6 @@ const About = () => {
     {name: 'Python', icon: <SiPython color="#3776AB" />},
     {name: 'Java', icon: <FaJava color="#ED8B00" />},
     {name: 'React', icon: <SiReact color="#61DAFB" />},
-    {name: 'Django', icon: <SiDjango color="#7E22CE" />},
     {name: 'HTML5', icon: <SiHtml5 color="#E34F26" />},
     {name: 'CSS3', icon: <FaCss3Alt color="#1572B6" />},
     {name: 'JavaScript', icon: <SiJavascript color="#F7DF1E" />},
@@ -41,7 +33,7 @@ const About = () => {
     const tool = tools[i % tools.length]
     toolCards.push(
       <div key={i}
-        className="flex cursor-pointer items-center gap-4 rounded-2xl border border-gray-800 bg-[#1E293B] px-6 py-5 duration-300 hover:-translate-y-2 hover:border-emerald-400/60 hover:bg-gray-800"
+        className="flex items-center gap-4 rounded-2xl border border-gray-800 bg-[#1E293B] px-6 py-5"
       >
         <span className="text-3xl">{tool.icon}</span>
         <span className="font-medium text-gray-200">
@@ -57,7 +49,7 @@ const About = () => {
     const hobby = hobbies[i % hobbies.length]
     hobbyCards.push(
       <div key={i}
-        className="flex cursor-pointer items-center gap-4 rounded-2xl border border-gray-800 bg-[#1E293B] px-6 py-5 duration-300 hover:-translate-y-2 hover:border-emerald-400/60 hover:bg-gray-800"
+        className="flex items-center gap-4 rounded-2xl border border-gray-800 bg-[#1E293B] px-6 py-5"
       >
         {hobby}
       </div>
@@ -65,10 +57,7 @@ const About = () => {
   }
 
   return (
-    <div
-      id="about"
-      className="overflow-hidden bg-[#0F172A] px-6 pt-8 text-white"
-    >
+    <div id="about" className="overflow-hidden bg-[#0F172A] px-6 pt-8 text-white">
       <div id="about-head" className="mb-20 text-center">
         <h4 className="mb-4 text-0.5xl font-semibold tracking-[0.3em] text-emerald-400">
           ABOUT ME

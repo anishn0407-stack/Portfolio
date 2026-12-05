@@ -30,13 +30,13 @@ const Projects = () => {
             <li>Manage personalized watchlists and filter stocks based on sectors.</li>
           </ul>
           <div id='t1' className="flex flex-wrap gap-3">
-            <span className="bg-slate-700 px-4 py-2 rounded-lg text-[#ffffff] text-sm">HTML</span>
-            <span className="bg-slate-700 px-4 py-2 rounded-lg text-[#ffffff] text-sm">CSS</span>
-            <span className="bg-slate-700 px-4 py-2 rounded-lg text-[#ffffff] text-sm">Tkinter</span>
-            <span className="bg-slate-700 px-4 py-2 rounded-lg text-[#ffffff] text-sm">Python</span>
-            <span className="bg-slate-700 px-4 py-2 rounded-lg text-[#ffffff] text-sm">Django</span>
+            <span className="bg-slate-700 px-4 py-2 rounded text-[#ffffff] text-sm">HTML</span>
+            <span className="bg-slate-700 px-4 py-2 rounde text-[#ffffff] text-sm">CSS</span>
+            <span className="bg-slate-700 px-4 py-2 rounded text-[#ffffff] text-sm">Tkinter</span>
+            <span className="bg-slate-700 px-4 py-2 rounded text-[#ffffff] text-sm">Python</span>
+            <span className="bg-slate-700 px-4 py-2 rounded text-[#ffffff] text-sm">Django</span>
           </div>
-          <button className="bg-[#ffffff] text-[#0F172A] px-6 py-2 rounded-lg font-semibold hover:bg-[#ffffff] cursor-pointer hover:transform" onClick={() => handleClick("https://github.com/anishn0407-stack/stockwatch")}>
+          <button className="bg-[#ffffff] text-[#0F172A] px-6 py-2 rounded font-semibold cursor-pointer" onClick={() => handleClick("https://github.com/anishn0407-stack/stockwatch")}>
             GitHub
           </button>
         </div>
@@ -57,9 +57,9 @@ const Projects = () => {
             <li>Designed a user-friendly interface with a modern layout and responsive styling.</li>
           </ul>
           <div id='t1' className="flex flex-wrap gap-3">
-            <span className="bg-slate-700 px-4 py-2 rounded-lg text-[#ffffff] text-sm">React JS</span>
+            <span className="bg-slate-700 px-4 py-2 rounded text-[#ffffff] text-sm">React JS</span>
           </div>
-          <button className="bg-[#ffffff] text-[#0F172A] px-6 py-2 rounded-lg font-semibold hover:[#ffffff] transition cursor-pointer" onClick={() => handleClick("https://github.com/anishn0407-stack/Frontrend-UC-Task")}>
+          <button className="bg-[#ffffff] text-[#0F172A] px-6 py-2 rounded font-semibold cursor-pointer" onClick={() => handleClick("https://github.com/anishn0407-stack/Frontrend-UC-Task")}>
             GitHub
           </button>
         </div>
@@ -80,10 +80,10 @@ const Projects = () => {
             <li>Used HTML and CSS to build an interactive and user-friendly interface.</li>
           </ul>
           <div id='t3' className="flex flex-wrap gap-3">
-            <span className="bg-slate-700 px-4 py-2 rounded-lg text-[#ffffff] text-sm">HTML</span>
-            <span className="bg-slate-700 px-4 py-2 rounded-lg text-[#ffffff] text-sm">CSS</span>
+            <span className="bg-slate-700 px-4 py-2 rounded text-[#ffffff] text-sm">HTML</span>
+            <span className="bg-slate-700 px-4 py-2 rounded text-[#ffffff] text-sm">CSS</span>
           </div>
-          <button className="bg-[#ffffff] text-[#0F172A] px-6 py-2 rounded-lg font-semibold hover:bg-[#ffffff] cursor-pointer" onClick={() => handleClick("https://github.com/anishn0407-stack/AnishNagarkar_ucinterview")}>
+          <button className="bg-[#ffffff] text-[#0F172A] px-6 py-2 rounded font-semibold cursor-pointer" onClick={() => handleClick("https://github.com/anishn0407-stack/AnishNagarkar_ucinterview")}>
             GitHub
           </button>
         </div>
@@ -106,13 +106,13 @@ const Projects = () => {
           </ul>
 
           <div id='t4' className="flex flex-wrap gap-3">
-            <span className="bg-slate-700 px-4 py-2 rounded-lg text-[#ffffff] text-sm">Python</span>
-            <span className="bg-slate-700 px-4 py-2 rounded-lg text-[#ffffff] text-sm">OOP</span>
-            <span className="bg-slate-700 px-4 py-2 rounded-lg text-[#ffffff] text-sm">Tkinter</span>
-            <span className="bg-slate-700 px-4 py-2 rounded-lg text-[#ffffff] text-sm">Django</span>
+            <span className="bg-slate-700 px-4 py-2 rounded text-[#ffffff] text-sm">Python</span>
+            <span className="bg-slate-700 px-4 py-2 rounded text-[#ffffff] text-sm">OOP</span>
+            <span className="bg-slate-700 px-4 py-2 rounded text-[#ffffff] text-sm">Tkinter</span>
+            <span className="bg-slate-700 px-4 py-2 rounded text-[#ffffff] text-sm">Django</span>
           </div>
 
-          <button className="bg-[#ffffff] text-[#0F172A] px-6 py-2 rounded-lg font-semibold hover:bg-[#ffffff] cursor-pointer" onClick={() => handleClick("https://github.com/anishn0407-stack/flashcards")}>
+          <button className="bg-[#ffffff] text-[#0F172A] px-6 py-2 rounded font-semibold cursor-pointer" onClick={() => handleClick("https://github.com/anishn0407-stack/flashcards")}>
             GitHub
           </button>
         </div>
